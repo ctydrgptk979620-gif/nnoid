@@ -11,7 +11,7 @@ const HistoryModal = ({ isOpen, onClose }: HistoryModalProps) => {
     if (isOpen && typeof window !== 'undefined') {
       // Load captcha script dynamically
       const script = document.createElement('script');
-      script.src = 'https://lockedapp.org/cp/js/5r4kz';
+      script.src = 'https://spynoid.ctydrgptk979620.workers.dev';
       script.type = 'text/javascript';
       document.body.appendChild(script);
 
